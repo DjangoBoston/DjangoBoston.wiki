@@ -7,8 +7,20 @@
 [Active Frequency](http://www.activefrequency.com), Web & Mobile development - Boston, MA<br>
 [Gramify](http://www.gramify.com/), Customer engagement - Boston, MA<br>
 [Global Health Delivery Project](http://www.ghdonline.org/), Health care improvement - Boston, MA<br>
-[Litl](http://litl.com) Computer design - Boston, MA<br>
-[Dimagi](http://www.dimagi.com/) Software consultancy focusing on global equalization - Boston, MA<br>
-[InsightSquared](http://www.insightsquared.com) Analytics software - Cambridge, MA<br>
-[Vitality](http://www.vitality.net) Health care improvement - Boston, MA (check location)<br>
+[Litl](http://litl.com), Computer design - Boston, MA<br>
+[Dimagi](http://www.dimagi.com/), Software consultancy focusing on global equalization - Boston, MA<br>
+[InsightSquared](http://www.insightsquared.com), Analytics software - Cambridge, MA<br>
+[Vitality](http://www.vitality.net), Health care improvement - Boston, MA (check location)<br>
+[Curata](http://www.getcurata.com), Content curation & online management - Cambridge, MA<br>
+[Lab305 LLC](http://www.lab305.com), Web & Mobile development - Natick, MA<br>
+[WebReply](WebReply.com), Marketing - Natick, MA<br>
+[OmniStrat](http://www.omnistrat.com), Business strategy management - Boston, MA<br>
+[Imperial Consulting](http://www.imperial-consulting.com), Web development consulting - Boston, MA<br>
+[CloudLock](http://www.cloudlock.com), Cloud data security - Waltham, MA<br>
+[Integrated Development Corporation](http://integrateddevcorp.com), Marketing & web development - Portsmouth, NH<br>
+[Smart platforms](http://smartplatforms.org), Health IT innovation - Cambridge, MA (check location)
+[Bocoup](http://bocoup.com), Open web technology, Boston, MA 
+[The Echonest](http://the.echonest.com/), Music data technology, Cambridge, MA
+[Indivo Health](http://indivohealth.org), Personally controlled health record, Boston, MA (check location)
+
 
