@@ -45,4 +45,9 @@ Format is: Company, service provided, office location
 [Custom Made](http://www.custommade.com/), Custom made service - Cambridge, MA<br>
 [Jana](http://www.jana.com/), Mobile research and promotions - Boston, MA<br>
 [US Green Data](http://www.usgreendata.com/), Green energy data - Cambridge, MA<br>
+[Propel Marketing](http://www.usgreendata.com/), Marketing service - Quincy, MA<br>
+[Locu](https://locu.com/), Restaurant menu management - Cambridge, MA<br>
+[Compete](http://www.compete.com/us/), Website traffic analytics - Boston, MA<br>
+[On The Spot Systems](www.onthespotsystems.com ), Customer satisfaction survey service - Newton, MA<br>
+[Go Botany](http://gobotany.newenglandwild.org/), Plant ID search service<br>
 
