@@ -6,5 +6,9 @@
 [Optaros](http://www.optaros.com), Digital Commerce Services - Boston, MA<br>
 [Active Frequency](http://www.activefrequency.com), Web & Mobile development - Boston, MA<br>
 [Gramify](http://www.gramify.com/), Customer engagement - Boston, MA<br>
-[Global Health Delivery Project](http://www.ghdonline.org/), Health care improvement, Boston, MA<br>
+[Global Health Delivery Project](http://www.ghdonline.org/), Health care improvement - Boston, MA<br>
+[Litl](http://litl.com) Computer design - Boston, MA<br>
+[Dimagi](http://www.dimagi.com/) Software consultancy focusing on global equalization - Boston, MA<br>
+[InsightSquared](http://www.insightsquared.com) Analytics software - Cambridge, MA<br>
+[Vitality](http://www.vitality.net) Health care improvement - Boston, MA (check location)<br>
 
