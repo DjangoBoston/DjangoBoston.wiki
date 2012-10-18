@@ -18,9 +18,14 @@
 [Imperial Consulting](http://www.imperial-consulting.com), Web development consulting - Boston, MA<br>
 [CloudLock](http://www.cloudlock.com), Cloud data security - Waltham, MA<br>
 [Integrated Development Corporation](http://integrateddevcorp.com), Marketing & web development - Portsmouth, NH<br>
-[Smart platforms](http://smartplatforms.org), Health IT innovation - Cambridge, MA (check location)
-[Bocoup](http://bocoup.com), Open web technology, Boston, MA 
-[The Echonest](http://the.echonest.com/), Music data technology, Cambridge, MA
-[Indivo Health](http://indivohealth.org), Personally controlled health record, Boston, MA (check location)
+[Smart platforms](http://smartplatforms.org), Health IT innovation - Cambridge, MA (check location)<br>
+[Bocoup](http://bocoup.com), Open web technology, Boston, MA<br>
+[The Echonest](http://the.echonest.com/), Music data technology, Cambridge, MA<br>
+[Boston Children's Hospital](http://indivohealth.org), Personally controlled health record - Boston, MA (check location)<br>
+[Wicked Local](http://www.wickedlocal.com), Boston news organization - Boston, MA<br>
+[RentMaps](http://rentmaps.com), Apartment reviews - Boston, MA (check location)<br>
+[StudioShare](http://www.studioshare.org), Community-based photo rental - Boston, MA<br>
+[TourSphere](http://www.toursphere.com), Tour app development - Boston, MA<br>
+[Manabi](http://Manabi.org), Japanese flashcards maker - Boston, MA (check location)<br>
 
 
