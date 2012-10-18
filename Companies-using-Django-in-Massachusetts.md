@@ -2,7 +2,7 @@ The following companies have a presence in Massachusetts and are working with Dj
 
 Format is: Company, service provided, office location
 
-
+[Jazkarta](http://jazkarta.com/), Python and Django development shopt - Cambridge, MA
 [AppExplorer](http://www.appexplorer.com/), Mobile app search - Boston, MA (check location)<br>
 [Kapwrestling](http://kapwrestling.net), Tournament organizer - Boston, MA (check location)<br>
 [EngagedMinds](http://www.engagedmindsinc.com), Academic Analytics System - Boston, MA (check location)<br>
