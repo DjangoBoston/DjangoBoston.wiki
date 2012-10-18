@@ -35,4 +35,14 @@ Format is: Company, service provided, office location
 [Papa products](http://papaproducts.com), Baby accessories - Boston, MA<br>
 [WantBox](http://wantbox.com), Product and service matching system - Boston, MA (check location)<br>
 [Locately](http://www.locately.com), Location analytics - Boston, MA<br>
+[Harvard Medical School](http://portal.nebiogrid.org), Biology web apps - Boston, MA (check location)<br>
+[The Boston Globe](http://boston.com), Boston newspaper - Boston, MA<br>
+[Adobe Systems](http://acrobat.com), Document services - Boston, MA (check location)<br>
+[Know your bank](www.knowyourbank.com), Bank comparison service - Boston, MA<br>
+[Wanderu](Wanderu.com), Ground transportation finder - Boston, MA<br>
+[PowerDash LLC](http://www.powerdash.com/), Clean energy SaaS provider - Boston, MA<br>
+[TalkTo](http://talkto.com/?u1=rJJTLux), Text a business - Boston, MA (check location)<br>
+[Custom Made](http://www.custommade.com/), Custom made service - Cambridge, MA<br>
+[Jana](http://www.jana.com/), Mobile research and promotions - Boston, MA<br>
+[US Green Data](http://www.usgreendata.com/), Green energy data - Cambridge, MA<br>
 
