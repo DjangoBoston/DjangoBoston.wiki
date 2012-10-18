@@ -1,3 +1,8 @@
+The following companies have a presence in the Boston area and are working with Ruby.
+
+Format is: Company, interesting details, office location
+
+
 [AppExplorer](http://www.appexplorer.com/), Mobile app search - Boston, MA (check location)<br>
 [Kapwrestling](http://kapwrestling.net), Tournament organizer - Boston, MA (check location)<br>
 [EngagedMinds](http://www.engagedmindsinc.com), Academic Analytics System - Boston, MA (check location)<br>
@@ -27,5 +32,7 @@
 [StudioShare](http://www.studioshare.org), Community-based photo rental - Boston, MA<br>
 [TourSphere](http://www.toursphere.com), Tour app development - Boston, MA<br>
 [Manabi](http://Manabi.org), Japanese flashcards maker - Boston, MA (check location)<br>
-
+[Papa products](http://papaproducts.com), Baby accessories - Boston, MA<br>
+[WantBox](http://wantbox.com), Product and service matching system - Boston, MA (check location)<br>
+[Locately](http://www.locately.com), Location analytics - Boston, MA<br>
 
