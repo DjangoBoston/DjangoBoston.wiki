@@ -1,4 +1,4 @@
-The following companies have a presence in the Boston area and are working with Django.
+The following companies have a presence in Massachusetts and are working with Django.
 
 Format is: Company, service provided, office location
 
