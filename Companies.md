@@ -1,6 +1,6 @@
-The following companies have a presence in the Boston area and are working with Ruby.
+The following companies have a presence in the Boston area and are working with Django.
 
-Format is: Company, interesting details, office location
+Format is: Company, service provided, office location
 
 
 [AppExplorer](http://www.appexplorer.com/), Mobile app search - Boston, MA (check location)<br>
