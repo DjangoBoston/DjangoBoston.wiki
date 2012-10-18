@@ -56,6 +56,7 @@ Format is: Company, service provided, office location
 [Vinely](https://www.vinely.com), Wine tasting service - Cambridge, MA<br>
 [Entrepreneurial Finacial Lab](http://www.eflglobal.com/) - Financial services for Entrepreneurs - Cambridge, MA<br>
 [Harvard Crimson](http://www.thecrimson.com/), College newspaper - Cambridge, MA<br>
- 
+[Embedly](http://embed.ly/) Content embedding software - Boston, MA<br>
+
 
 
