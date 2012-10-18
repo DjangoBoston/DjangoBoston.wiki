@@ -54,5 +54,8 @@ Format is: Company, service provided, office location
 [EnergySage](http://energysage.com/), Energy systems service - Cambridge, MA<br>
 [Rue La La](http://www.ruelala.com/), High-end clothes shopping service - Boston, MA<br>
 [Vinely](https://www.vinely.com), Wine tasting service - Cambridge, MA<br>
+[Entrepreneurial Finacial Lab](http://www.eflglobal.com/) - Financial services for Entrepreneurs - Cambridge, MA<br>
+[Harvard Crimson](http://www.thecrimson.com/), College newspaper - Cambridge, MA<br>
+ 
 
 
