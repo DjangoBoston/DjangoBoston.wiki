@@ -49,5 +49,10 @@ Format is: Company, service provided, office location
 [Locu](https://locu.com/), Restaurant menu management - Cambridge, MA<br>
 [Compete](http://www.compete.com/us/), Website traffic analytics - Boston, MA<br>
 [On The Spot Systems](www.onthespotsystems.com ), Customer satisfaction survey service - Newton, MA<br>
-[Go Botany](http://gobotany.newenglandwild.org/), Plant ID search service<br>
+[Go Botany](http://gobotany.newenglandwild.org/), Plant ID search service - Boston, MA (check location)<br>
+[Again Faster](https://www.againfaster.com/), CrossFit equipment - Boston, MA (check location)<br>
+[EnergySage](http://energysage.com/), Energy systems service - Cambridge, MA 
+[Rue La La](http://www.ruelala.com/), High-end clothes shopping service - Boston, MA
+[Vinely](https://www.vinely.com), Wine tasting service - Cambridge, MA
+
 
