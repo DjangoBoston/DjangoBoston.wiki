@@ -23,7 +23,7 @@ Format is: Company, service provided, office location
 
 ### Marketing
 [Hubspot](http://hubspot.com), Inbound marketing - Cambridge, MA<br>
-[WebReply](WebReply.com), Marketing - Natick, MA<br>
+[WebReply](http://WebReply.com), Marketing - Natick, MA<br>
 [Propel Marketing](http://propelmarketing.com/), Marketing service - Quincy, MA<br>
 
 ### Education
