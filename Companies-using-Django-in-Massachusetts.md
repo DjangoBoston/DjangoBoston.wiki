@@ -3,7 +3,7 @@ The following companies have a presence in Massachusetts and are working with Dj
 Format is: Company, service provided, office location
 
 ## Consulting companies that provide Django consulting and development services
-[Jazkarta](http://jazkarta.com/), Python and Django development shopt - Cambridge, MA<br>
+[Jazkarta](http://jazkarta.com/), Python and Django development shop - Cambridge, MA<br>
 [Optaros](http://www.optaros.com), Digital Commerce Services - Boston, MA<br>
 [Active Frequency](http://www.activefrequency.com), Web & Mobile development - Boston, MA<br>
 [Lab305 LLC](http://www.lab305.com), Web & Mobile development - Natick, MA<br>
