@@ -60,6 +60,7 @@ Format is: Company, service provided, office location
 [Rue La La](http://www.ruelala.com/), High-end clothes shopping service - Boston, MA<br>
 
 ### Uncategorized
+[Appsembler](http://appsembler.com, SaaS-as-a-service - Cambridge, MA<br>
 [Nasuni](http://www.nasuni.com), IT Consolidation - Boston, MA (check location)<br>
 [MuckRock](http://www.muckrock.com), Freedom of Information Requests filer - Boston, MA (check location)<br>
 [Gramify](http://www.gramify.com/), Customer engagement - Boston, MA<br>
