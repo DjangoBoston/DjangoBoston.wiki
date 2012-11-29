@@ -61,6 +61,7 @@ Format is: Company, service provided, office location
 
 ### Uncategorized
 [Appsembler](http://appsembler.com), SaaS-as-a-service - Cambridge, MA<br>
+[SilviaTerra](http://www.silviaterra.com), Quantitative forest management - Cambridge, MA<br>
 [Kapwrestling](http://kapwrestling.net), Tournament organizer - Boston, MA (check location)<br>
 [Nasuni](http://www.nasuni.com), IT Consolidation - Boston, MA (check location)<br>
 [MuckRock](http://www.muckrock.com), Freedom of Information Requests filer - Boston, MA (check location)<br>
