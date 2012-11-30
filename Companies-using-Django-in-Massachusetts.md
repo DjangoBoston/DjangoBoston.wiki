@@ -33,7 +33,8 @@ Format is: Company, service provided, office location
 [EngagedMinds](http://www.engagedmindsinc.com), Academic Analytics System - Boston, MA (check location)<br>
 [FinalsClub](http://finalsclub.org/), Cambridge, MA<br>
 [Harvard University, Department of Molecular and Cellular Bilogy](http://www.mcb.harvard.edu/), Cambridge, MA<br />
-[Matchbox](http://www.matchbox.com), Streamlined College Admissions System - Cambridge, MA
+[Matchbox](http://www.matchbox.com), Streamlined College Admissions System - Cambridge, MA<br>
+[Safari Books Online](http://safaribooksonline.com/), Online books and education - Boston, MA
 
 ### News/Media
 [The Boston Globe](http://boston.com), Boston newspaper - Boston, MA<br>
@@ -75,7 +76,7 @@ Format is: Company, service provided, office location
 [Curata](http://www.getcurata.com), Content curation & online management - Cambridge, MA<br>
 [OmniStrat](http://www.omnistrat.com), Business strategy management - Boston, MA<br>
 [CloudLock](http://www.cloudlock.com), Cloud data security - Waltham, MA<br>
-[The Echonest](http://the.echonest.com/), Music data technology, Cambridge, MA<br>
+[The Echonest](http://the.echonest.com/), Music data technology - Somerville, MA<br>
 [RentMaps](http://rentmaps.com), Apartment reviews - Boston, MA (check location)<br>
 [StudioShare](http://www.studioshare.org), Community-based photo rental - Boston, MA<br>
 [Manabi](http://Manabi.org), Japanese flashcards maker - Boston, MA (check location)<br>
