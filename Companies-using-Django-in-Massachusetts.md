@@ -30,7 +30,7 @@ Format is: Company, service provided, office location
 [EngagedMinds](http://www.engagedmindsinc.com), Academic Analytics System - Boston, MA (check location)<br>
 [Matchbox](http://www.matchbox.com), Streamlined College Admissions System - Cambridge, MA<br>
 [Caramel](http://caramel.storyandstructure.com/), Mobile recruitment for higher education - Cambridge, MA<br>
-[Harvard University - Department of Molecular and Cellular Bilogy](http://www.mcb.harvard.edu/), Cambridge, MA<br />
+[Harvard University - Department of Molecular and Cellular Bilogy](http://www.mcb.harvard.edu/) - Cambridge, MA<br />
 ### News/Media
 [The Boston Globe](http://boston.com), Boston newspaper - Boston, MA<br>
 [Harvard Crimson](http://www.thecrimson.com/), College newspaper - Cambridge, MA<br>
