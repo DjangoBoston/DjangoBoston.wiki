@@ -35,6 +35,7 @@ Format is: Company, service provided, office location
 [The Boston Globe](http://boston.com), Boston newspaper - Boston, MA<br>
 [Harvard Crimson](http://www.thecrimson.com/), College newspaper - Cambridge, MA<br>
 [Wicked Local](http://www.wickedlocal.com), Boston news organization - Boston, MA<br>
+[MuckRock](https://www.muckrock.com), Boston news start-up — Boston, MA<br>
 
 ### Analytics
 [InsightSquared](http://www.insightsquared.com), Analytics software - Cambridge, MA<br>
