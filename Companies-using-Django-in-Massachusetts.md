@@ -31,6 +31,8 @@ Format is: Company, service provided, office location
 [Matchbox](http://www.matchbox.com), Streamlined College Admissions System - Cambridge, MA<br>
 [Caramel](http://caramel.storyandstructure.com/), Mobile recruitment for higher education - Cambridge, MA<br>
 [Harvard University, Department of Molecular and Cellular Bilogy](http://www.mcb.harvard.edu/), Cambridge, MA<br />
+[FinalsClub](http://finalsclub.org/), Cambridge, MA
+
 ### News/Media
 [The Boston Globe](http://boston.com), Boston newspaper - Boston, MA<br>
 [Harvard Crimson](http://www.thecrimson.com/), College newspaper - Cambridge, MA<br>
@@ -86,4 +88,3 @@ Format is: Company, service provided, office location
 [Again Faster](https://www.againfaster.com/), CrossFit equipment - Boston, MA (check location)<br>
 [Vinely](https://www.vinely.com), Wine tasting service - Cambridge, MA<br>
 [Embedly](http://embed.ly/) Content embedding software - Boston, MA<br>
-
