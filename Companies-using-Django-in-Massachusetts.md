@@ -48,7 +48,7 @@ Format is: Company, service provided, office location
 
 ### Financial
 [Entrepreneurial Financial Lab](http://www.eflglobal.com/) - Financial services for Entrepreneurs - Cambridge, MA<br>
-[Know your bank](http://www.knowyourbank.com), Bank comparison service - Boston, MA<br>
+[Knowyourbank](http://www.knowyourbank.com), Bank comparison service - Boston, MA<br>
 
 ### Mobile
 [AppExplorer](http://www.appexplorer.com/), Mobile app search - Boston, MA (check location)<br>
