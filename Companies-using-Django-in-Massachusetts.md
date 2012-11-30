@@ -55,6 +55,7 @@ Format is: Company, service provided, office location
 [AppExplorer](http://www.appexplorer.com/), Mobile app search - Boston, MA (check location)<br>
 [Jana](http://www.jana.com/), Mobile research and promotions - Boston, MA<br>
 [TourSphere](http://www.toursphere.com), Mobile tour apps - Boston, MA<br>
+[Mapkin](http://mapkin.co/), Simple, shareable navigation - Cambridge, MA<br>
 
 ### Shopping
 [Custom Made](http://www.custommade.com/), Custom made service - Cambridge, MA<br>
