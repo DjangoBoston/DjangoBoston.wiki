@@ -30,7 +30,7 @@ Format is: Company, service provided, office location
 [EngagedMinds](http://www.engagedmindsinc.com), Academic Analytics System - Boston, MA (check location)<br>
 [Matchbox](http://www.matchbox.com), Streamlined College Admissions System - Cambridge, MA<br>
 [Caramel](http://caramel.storyandstructure.com/), Mobile recruitment for higher education - Cambridge, MA<br>
-[Harvard University - Department of Molecular and Cellular Bilogy](http://www.mcb.harvard.edu/) - Cambridge, MA<br />
+[Harvard University - Department of Molecular and Cellular Bilogy](http://www.mcb.harvard.edu/), Cambridge, MA<br />
 ### News/Media
 [The Boston Globe](http://boston.com), Boston newspaper - Boston, MA<br>
 [Harvard Crimson](http://www.thecrimson.com/), College newspaper - Cambridge, MA<br>
@@ -66,7 +66,6 @@ Format is: Company, service provided, office location
 [SilviaTerra](http://www.silviaterra.com), Quantitative forest management - Cambridge, MA<br>
 [Kapwrestling](http://kapwrestling.net), Tournament organizer - Boston, MA (check location)<br>
 [Nasuni](http://www.nasuni.com), IT Consolidation - Boston, MA (check location)<br>
-[MuckRock](http://www.muckrock.com), Freedom of Information Requests filer - Boston, MA (check location)<br>
 [Gramify](http://www.gramify.com/), Customer engagement - Boston, MA<br>
 [Litl](http://litl.com), Computer design - Boston, MA<br>
 [Curata](http://www.getcurata.com), Content curation & online management - Cambridge, MA<br>
