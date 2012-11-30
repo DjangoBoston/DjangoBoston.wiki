@@ -25,6 +25,7 @@ Format is: Company, service provided, office location
 [Hubspot](http://hubspot.com), Inbound marketing - Cambridge, MA<br>
 [WebReply](http://WebReply.com), Marketing - Natick, MA<br>
 [Propel Marketing](http://propelmarketing.com/), Marketing service - Quincy, MA<br>
+[Lucidel](http://lucidel.com), Next Gen Web Analytics - Cambridge, MA<br>
 
 ### Education
 [EngagedMinds](http://www.engagedmindsinc.com), Academic Analytics System - Boston, MA (check location)<br>
