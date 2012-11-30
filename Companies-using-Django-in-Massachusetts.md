@@ -28,11 +28,12 @@ Format is: Company, service provided, office location
 [Lucidel](http://lucidel.com), Next Gen Web Analytics - Cambridge, MA<br>
 
 ### Education
-[EngagedMinds](http://www.engagedmindsinc.com), Academic Analytics System - Boston, MA (check location)<br>
-[Matchbox](http://www.matchbox.com), Streamlined College Admissions System - Cambridge, MA<br>
 [Caramel](http://caramel.storyandstructure.com/), Mobile recruitment for higher education - Cambridge, MA<br>
-[Harvard University, Department of Molecular and Cellular Bilogy](http://www.mcb.harvard.edu/), Cambridge, MA<br />
+[edX](http://edx.org), Online course from Harvard, MIT, etc - Cambridge, MA<br>
+[EngagedMinds](http://www.engagedmindsinc.com), Academic Analytics System - Boston, MA (check location)<br>
 [FinalsClub](http://finalsclub.org/), Cambridge, MA
+[Harvard University, Department of Molecular and Cellular Bilogy](http://www.mcb.harvard.edu/), Cambridge, MA<br />
+[Matchbox](http://www.matchbox.com), Streamlined College Admissions System - Cambridge, MA<br>
 
 ### News/Media
 [The Boston Globe](http://boston.com), Boston newspaper - Boston, MA<br>
