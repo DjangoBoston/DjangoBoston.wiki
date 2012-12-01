@@ -10,7 +10,7 @@ Format is: Company, service provided, office location
 [Imperial Consulting](http://www.imperial-consulting.com), Web development consulting - Boston, MA<br>
 [Bocoup](http://bocoup.com), Open web technology, Boston, MA<br>
 [Integrated Development Corporation](http://integrateddevcorp.com), Marketing & web development - Portsmouth, NH<br>
-[Dimagi](http://www.dimagi.com/), Software consultancy focusing on global equalization - Boston, MA<br>
+[Dimagi](http://www.dimagi.com/), Software consultancy focusing on global equalization - Cambridge, MA<br>
 
 ## Companies and Organizations using Django
 
