@@ -34,7 +34,7 @@ Format is: Company, service provided, office location
 [FinalsClub](http://finalsclub.org/), Cambridge, MA<br>
 [Harvard University, Department of Molecular and Cellular Bilogy](http://www.mcb.harvard.edu/), Cambridge, MA<br />
 [Matchbox](http://www.matchbox.com), Streamlined College Admissions System - Cambridge, MA<br>
-[Safari Books Online](http://safaribooksonline.com/), Online books and education - Boston, MA
+[Safari Books Online](http://safaribooksonline.com/), Online books and education - Boston, MA<br>
 [Testive](http://www.testive.com), Online Test Preparation (just SAT for now) - Boston, MA
 
 ### News/Media
