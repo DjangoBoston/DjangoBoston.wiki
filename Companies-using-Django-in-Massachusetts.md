@@ -68,6 +68,11 @@ Format is: Company, service provided, office location
 [Custom Made](http://www.custommade.com/), Custom made service - Cambridge, MA<br>
 [Rue La La](http://www.ruelala.com/), High-end clothes shopping service - Boston, MA<br>
 
+### Parenting and Childcare
+[SittingAround](https://www.sittingaround.com/) - Helping parents find babysitters - Belmont and Boston, MA<br>
+[Papa products](http://papaproducts.com), Baby accessories - Boston, MA<br>
+
+
 ### Uncategorized
 [Appsembler](http://appsembler.com), SaaS-as-a-service - Cambridge, MA<br>
 [SilviaTerra](http://www.silviaterra.com), Quantitative forest management - Cambridge, MA<br>
@@ -82,7 +87,6 @@ Format is: Company, service provided, office location
 [RentMaps](http://rentmaps.com), Apartment reviews - Boston, MA (check location)<br>
 [StudioShare](http://www.studioshare.org), Community-based photo rental - Boston, MA<br>
 [Manabi](http://Manabi.org), Japanese flashcards maker - Boston, MA (check location)<br>
-[Papa products](http://papaproducts.com), Baby accessories - Boston, MA<br>
 [WantBox](http://wantbox.com), Product and service matching system - Boston, MA (check location)<br>
 [Adobe Systems](http://acrobat.com), Document services - Boston, MA (check location)<br>
 [Wanderu](http://Wanderu.com), Ground transportation finder - Boston, MA<br>
