@@ -67,6 +67,7 @@ Format is: Company, service provided, office location
 ### Shopping
 [Custom Made](http://www.custommade.com/), Custom made service - Cambridge, MA<br>
 [Rue La La](http://www.ruelala.com/), High-end clothes shopping service - Boston, MA<br>
+[Again Faster Equipment](http://www.againfaster.com), Functional Fitness and Strength & Conditioning gear and education - Boston, MA<br>
 
 ### Parenting and Childcare
 [SittingAround](https://www.sittingaround.com/) - Helping parents find babysitters - Belmont and Boston, MA<br>
