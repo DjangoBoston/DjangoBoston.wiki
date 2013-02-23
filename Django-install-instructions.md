@@ -10,13 +10,13 @@ $ python distribute_setup.py
 ### Install pip (alternative to easy_install)
 
 ```
-$ easy_install pip
+$ sudo easy_install pip
 ```
 
 ### Install virtualenv 
 
 ```
-$ pip install virtualenv
+$ sudo pip install virtualenv
 ```
 
 Optionally install virtualenvwrapper
@@ -55,7 +55,7 @@ If you get an error message about msiexec.exe, make sure that it's on your PATH.
 Make a virtualenv and install Django into it
 
 ```
-$ virtualenv mydjangoenv
+$ sudo virtualenv mydjangoenv
 $ source mydjangoenv/bin/activate
 (mydjangoenv)$ pip install django
 ```
