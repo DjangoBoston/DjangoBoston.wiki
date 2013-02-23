@@ -1,4 +1,4 @@
-# Week one feedback (2/23/2013)
+# Week one feedback \(2/23/2013)
 ## Tutorial
 - Tutorial was too long (only one person got done) 
 - More tangible example
@@ -15,6 +15,6 @@
 - Set up people in the room based on operating system
 
 ## Other Options to explore for recommended tutorial
-[http://gettingstartedwithdjango.com/](http://gettingstartedwithdjango.com/)
-[http://nahimnasser.github.com/django-unchained/](http://gettingstartedwithdjango.com/)
+[http://gettingstartedwithdjango.com/](http://gettingstartedwithdjango.com/)  
+[http://nahimnasser.github.com/django-unchained/](http://gettingstartedwithdjango.com/)  
 
