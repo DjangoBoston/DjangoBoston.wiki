@@ -1,4 +1,4 @@
-# Week one feedback \(2/23/2013)
+# Week one feedback -- Feb 22, 2013  
 ## Tutorial
 - Tutorial was too long (only one person got done) 
 - More tangible example
