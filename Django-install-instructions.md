@@ -61,3 +61,7 @@ $ source mydjangoenv/bin/activate
 ```
 
 More install help for all platforms at http://python-guide.readthedocs.org/
+
+## Congratulations!
+
+You're ready to start the [Django tutorial](https://docs.djangoproject.com/en/1.4/intro/tutorial01/).
