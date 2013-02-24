@@ -30,4 +30,4 @@ suggested improvements for timing:
 
 ## Other Options to explore for recommended tutorial
 [http://gettingstartedwithdjango.com/](http://gettingstartedwithdjango.com/)  
-[http://nahimnasser.github.com/django-unchained/](http://gettingstartedwithdjango.com/)  
+[http://nahimnasser.github.com/django-unchained/](http://nahimnasser.github.com/django-unchained/)  
