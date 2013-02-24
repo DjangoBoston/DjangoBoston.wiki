@@ -31,3 +31,6 @@ suggested improvements for timing:
 ## Other Options to explore for recommended tutorial
 [http://gettingstartedwithdjango.com/](http://gettingstartedwithdjango.com/)  
 [http://nahimnasser.github.com/django-unchained/](http://nahimnasser.github.com/django-unchained/)  
+
+## Jacob Kaplan Moss on "Where people struggle learning Django"
+https://gist.github.com/jacobian/4958026
