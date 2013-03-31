@@ -30,6 +30,7 @@ Format is: Company, service provided, office location
 
 ### Education
 [Caramel](http://caramel.storyandstructure.com/), Mobile recruitment for higher education - Cambridge, MA<br>
+[CheckiO](http://www.checkio.org/), Python game for developers - Boston, MA<br>
 [edX](http://edx.org), Online course from Harvard, MIT, etc - Cambridge, MA<br>
 [EngagedMinds](http://www.engagedmindsinc.com), Academic Analytics System - Boston, MA (check location)<br>
 [FinalsClub](http://finalsclub.org/), Cambridge, MA<br>
