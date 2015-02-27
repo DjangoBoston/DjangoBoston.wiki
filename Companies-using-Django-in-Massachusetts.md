@@ -39,6 +39,7 @@ Format is: Company, service provided, office location
 [Matchbox](http://www.matchbox.com), Streamlined College Admissions System - Cambridge, MA<br>
 [Safari Books Online](http://safaribooksonline.com/), Online books and education - Boston, MA<br>
 [Testive](http://www.testive.com), Online Test Preparation (just SAT for now) - Boston, MA
+[Harvard T.H. Chan School of Public Health](http://www.hsph.harvard.edu/), [Stem Cell Commons](http://stemcellcommons.org/): an open source platform for sharing, processing and analyzing stem cell data - Boston, MA
 
 ### News/Media
 [The Boston Globe](http://boston.com), Boston newspaper - Boston, MA<br>
