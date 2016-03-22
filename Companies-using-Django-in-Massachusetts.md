@@ -3,6 +3,7 @@ The following companies have a presence in Massachusetts and are working with Dj
 Format is: Company, service provided, office location
 
 ## Consulting companies that provide Django consulting and development services
+[Eldarion](http://Eldarion.com/), Python and Django web application development and hosting - Cambridge, MA<br>
 [AnvilEight](http://anvileight.com/), Python and Django development company with mobile development capabilities. - Kharkov, Ukraine<br>
 [Jazkarta](http://jazkarta.com/), Python and Django development shop - Cambridge, MA<br>
 [Optaros](http://www.optaros.com), Digital Commerce Services - Boston, MA<br>
