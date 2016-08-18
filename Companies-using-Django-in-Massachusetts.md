@@ -13,6 +13,7 @@ Format is: Company, service provided, office location
 [Bocoup](http://bocoup.com), Open web technology, Boston, MA<br>
 [Integrated Development Corporation](http://integrateddevcorp.com), Marketing & web development - Portsmouth, NH<br>
 [Dimagi](http://www.dimagi.com/), Software consultancy focusing on global equalization - Cambridge, MA<br>
+[Scampersand](http://scampersand.com/), Python/Django web development - Providence, RI<br>
 
 ## Companies and Organizations using Django
 
