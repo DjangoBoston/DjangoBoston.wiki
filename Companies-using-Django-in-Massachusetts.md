@@ -85,6 +85,7 @@ Format is: Company, service provided, office location
 [SilviaTerra](http://www.silviaterra.com), Quantitative forest management - Cambridge, MA<br>
 [Kapwrestling](http://kapwrestling.net), Tournament organizer - Boston, MA (check location)<br>
 [Nasuni](http://www.nasuni.com), IT Consolidation - Boston, MA (check location)<br>
+[EVTripping](http://evtripping.com), Electric Vehicle Trip Planning - Worcester, MA<br>
 [Gramify](http://www.gramify.com/), Customer engagement - Boston, MA<br>
 [Litl](http://litl.com), Computer design - Boston, MA<br>
 [Curata](http://www.getcurata.com), Content curation & online management - Cambridge, MA<br>
