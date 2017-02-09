@@ -28,6 +28,7 @@ Format is: Company, service provided, office location
 
 ### Marketing
 [Hubspot](http://hubspot.com), Inbound marketing - Cambridge, MA<br>
+[Klaviyo](http://klaviyo.com.com), ecommerce marketing data platform - Boston, MA<br>
 [WebReply](http://WebReply.com), Marketing - Natick, MA<br>
 [Propel Marketing](http://propelmarketing.com/), Marketing service - Quincy, MA<br>
 [Lucidel](http://lucidel.com), Next Gen Web Analytics - Cambridge, MA<br>
